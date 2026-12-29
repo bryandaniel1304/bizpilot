@@ -1,0 +1,17 @@
+{
+  "name": "bizpilot",
+  "version": "1.0.0",
+  "description": "Automated management system for small companies: CRM, invoicing, inventory, purchasing, expenses, HR, payroll, projects and a rules-based automation engine.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch-path=server server/index.js",
+    "seed": "node --disable-warning=ExperimentalWarning server/seed.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+  }
+}
